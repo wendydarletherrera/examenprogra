@@ -4,7 +4,7 @@ from flask import Flask, render_template
 app = Flask(__name__)
 
 # Ruta de la base de datos (debe estar en la raíz del proyecto)
-DATABASE = "database/examen.db"
+DATABASE = "database/examen.db 2.db"
 
 
 def get_db_connection():
